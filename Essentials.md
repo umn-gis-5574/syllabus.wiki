@@ -13,3 +13,9 @@ If you then open a new browser tab and navigate to `localhost:8080`, you should 
 3. Modify/add files and then **commit** your changes, again using the GitHub Desktop Application.
 4. **Sync** the changes with GitHub.
 5. From your fork create a **pull request** to turn in the assignment.
+
+### Amazon EC2 Start up
+1. go to login URL (https://gis5574.signin.aws.amazon.com/console)
+2. username is x500
+3. click on Instances
+4. right click on the instance with your x500 for a name, then Instance State => Start
