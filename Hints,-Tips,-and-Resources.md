@@ -9,5 +9,5 @@
 4. Commit and sync (may be called publish)  
 5. Visit your site at `<username>.github.io/<repo name>
 
-#Script for adding group layers for web zoom levels and scales to MXD.
+#Script for adding group layers for web zoom levels and scales to MXD
 Link [here](https://github.com/jeffreinhart/arcpy_tools/blob/master/buildBasemapLayers.py).
