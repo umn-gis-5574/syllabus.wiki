@@ -7,4 +7,7 @@
 2. Create a branch called `gh-pages`  
 3. Add your content to the new branch.  
 4. Commit and sync (may be called publish)  
-5. Visit your site at `<username>.github.io/<repo name>`
+5. Visit your site at `<username>.github.io/<repo name>
+
+#Script for adding group layers for web zoom levels and scales
+Link [here](https://github.com/jeffreinhart/arcpy_tools/blob/master/buildBasemapLayers.py).
